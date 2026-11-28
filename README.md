@@ -1,19 +1,19 @@
 # Delfines · Web
 
-Base local de pruebas preparada el 28/11/2026 a partir del HTML aportado por el usuario. No está publicada ni conectada a servicios.
+Base experimental aportada por el usuario. Repositorio privado: `delfinessiglo21/Delfinessiglo21-Web`.
 
-## Abrir
+Abrir `index.html` o servir esta carpeta con un servidor estático. No está publicada.
 
-Abrir `index.html` en un navegador.
+## Comprobado
 
-## Estado
+Navegación, menú móvil, selección del motivo de patrocinio, campos obligatorios y respuesta local del formulario. Sin anclas locales rotas ni imágenes fallidas en las comprobaciones realizadas.
 
-Web de demostración con formulario desactivado (`LIVE_FORM=false`). No activar la recogida de datos al desplegar: revisar también los atributos Netlify del formulario. Información institucional, textos, identidad visual y privacidad pendientes de validación. El logo incrustado del ejemplo queda pendiente de contraste con el original del club antes de publicar.
+Formulario sin backend: `method="dialog"`, `LIVE_FORM=false` y sin atributos que activen Netlify Forms. Para recibir mensajes habrá que preparar receptor, destinatario y privacidad, y probarlos. Cambiar la variable por sí solo no conecta Gmail.
 
-## GitHub
+PNG original de Delfines completo y proporcional, sin conversión ni modificación de bytes; fondo blanco donde hacía falta contraste.
 
-Repositorio privado: `delfinessiglo21/Delfinessiglo21-Web`, actualmente bajo la cuenta del club. La carpeta contiene solo la base de código; no subir la carpeta general del brain. Repositorio remoto privado creado por el usuario; cuenta delfinessiglo21 conectada. La licencia y los permisos de redistribución del código aportado deben aclararse antes de hacerlo público.
+## Pendiente
 
-## Verificación
+Validar textos institucionales, preferencias terminológicas, instalaciones, horarios, calendario y privacidad antes de publicar. Sin datos deportivos conectados. Autoría/licencia del material aportado pendientes de aclarar antes de hacerlo público.
 
-Scripts revisados sintácticamente con Node. No se ha realizado todavía una prueba funcional en navegador ni validación de importaciones o cálculos.
+No subir el brain, documentación personal o credenciales.
